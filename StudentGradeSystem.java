@@ -8,13 +8,13 @@ public class StudentGradeSystem {
     public static void main(String arg[]) {
         int choice;
         do {
-            System.out.println("\n------ Student Grade Management System ------");
+            System.out.println("\n------< Student Grade Management System >------");
 			System.out.println("1.Add Student");
 			System.out.println("2.Display All Students");
 			System.out.println("3.Search Student by ID"); 
 			System.out.println("4.Calculate Average Marks");
 			System.out.println("5.Exit");
-			System.out.println("-----------------------------------------------");
+			System.out.println("-------------------------------------------------");
             System.out.print("Enter your choice: ");
             choice = scanner.nextInt();
             scanner.nextLine();
@@ -71,7 +71,7 @@ public class StudentGradeSystem {
         System.out.print("Enter Student ID to search: ");
         String id = scanner.nextInt();
         for (Student s : students) {
-            if (s.getStudentId().equalsIgnoreCase(id))) {
+            if (s.getStudentId().equalsIgnoreCase(id)) {
                 System.out.println("Student Found: "+s);
                 return;
             }
@@ -88,6 +88,6 @@ public class StudentGradeSystem {
         for (Student s : students) {
             total += s.getMarks();
         }
-        System.out.println("\nAverage Marks: ",total/students.size());
+        System.out.println("\nAverage Marks: %.2f%n"+total/students.size());
     }
 }
