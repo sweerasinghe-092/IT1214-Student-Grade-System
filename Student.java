@@ -8,4 +8,17 @@ public class Student{
         this.studentName = studentName;
         this.marks = marks;
     }
+	public String getStudentId(){
+		return studentId; 
+		}
+    public String getStudentName(){
+		return studentName; 
+		}
+    public double getMarks(){
+		return marks; 
+		}
+		
+    public String toString() {
+        return "Student ID : "+studentId + "Name : "+studentName+"Marks: "+marks;
+    }
 }
