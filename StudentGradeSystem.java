@@ -53,15 +53,15 @@ public class StudentGradeSystem {
         scanner.nextLine();
 
         students.add(new Student(id,name,marks));
-        System.out.println("Student added successfully!");
+        System.out.println("\nStudent added successfully!");
     }
 
     static void displayAllStudents() {
         if (students.isEmpty()) {
-            System.out.println("No students found.");
+            System.out.println("\nNo students found.");
             return;
         }
-        System.out.println("--- All Students ---");
+        System.out.println("\n--- All Students ---");
         for (Student s : students) {
             System.out.println(s);
         }
@@ -69,25 +69,25 @@ public class StudentGradeSystem {
 
     static void searchStudent() {
         System.out.print("Enter Student ID to search: ");
-        String id = scanner.nextInt();
+        String id = scanner.nextLine();
         for (Student s : students) {
             if (s.getStudentId().equalsIgnoreCase(id)) {
-                System.out.println("Student Found: "+s);
+                System.out.println("\nStudent Found: \n"+ s);
                 return;
             }
         }
-        System.out.println("Student with ID "+id+" not found.");
+        System.out.println("\nStudent with ID "+ id +" not found.");
     }
 
     static void calculateAverage() {
         if (students.isEmpty()) {
-            System.out.println("No students to calculate average.");
+            System.out.println("\nNo students to calculate average.");
             return;
         }
         double total = 0;
         for (Student s : students) {
             total += s.getMarks();
         }
-        System.out.println("\nAverage Marks: %.2f%n"+total/students.size());
+        System.out.println("\nAverage Marks: %.2f%n" + total/students.size());
     }
 }

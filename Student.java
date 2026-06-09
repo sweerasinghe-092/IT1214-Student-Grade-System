@@ -19,6 +19,6 @@ public class Student{
 		}
 		
     public String toString() {
-        return "Student ID : "+studentId + "Name : "+studentName+"Marks: "+marks;
+        return "Student ID : "+ studentId + "\tName : " + studentName + "\tMarks: "+ marks;
     }
 }
